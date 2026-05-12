@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>עו"ד דרור בורנשטיין | מגדל משה אביב | מומחה למקרקעין</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1a2a6c;
+            --secondary-color: #b21f1f;
+            --light-bg: #f4f7f6;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Heebo', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(26, 42, 108, 0.85), rgba(26, 42, 108, 0.85)), 
+                        url('https://unsplash.com');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        h1 { font-size: 3.5rem; margin-bottom: 10px; font-weight: 900; }
+        .office-name { color: #fdbb2d; font-size: 1.8rem; display: block; margin-bottom: 15px; }
+
+        /* Form */
+        .lead-form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            max-width: 450px;
+            margin: 40px auto 0;
+            color: var(--text-dark);
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-family: 'Heebo';
+        }
+
+        .btn-submit {
+            background: var(--secondary-color);
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover { background: #8e1818; transform: translateY(-2px); }
+
+        /* Map Section */
+        .map-section { padding: 60px 0; text-align: center; background: #fff; }
+        .map-container {
+            margin-top: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            height: 400px;
+        }
+
+        /* WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: #25d366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+
+        footer { background: #1a1a1a; color: white; padding: 50px 20px; text-align: center; }
+        .contact-info a { color: #fdbb2d; text-decoration: none; font-weight: bold; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .lead-form { width: 90%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <span class="office-name">משרד עורכי דין דרור בורנשטיין</span>
+            <h1>עומדים לפני עסקת נדל"ן?</h1>
+            <p style="font-size: 1.4rem;">ליווי משפטי במגדל משה אביב - מגינים על האינטרסים שלכם.</p>
+            
+            <div class="lead-form">
+                <form>
+                    <input type="text" placeholder="שם מלא" required>
+                    <input type="tel" placeholder="מספר טלפון" required>
+                    <select>
+                        <option value="">באיזה נושא נוכל לעזור?</option>
+                        <option value="1">קנייה / מכירת דירה</option>
+                        <option value="2">נדל"ן מסחרי</option>
+                        <option value="3">מיסוי מקרקעין</option>
+                    </select>
+                    <button type="submit" class="btn-submit">תיאום שיחת ייעוץ</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Map Section -->
+    <section class="map-section container">
+        <h2>מוזמנים לפגישה במשרדנו</h2>
+        <p>רחוב ז'בוטינסקי 7, מגדל משה אביב (קומה 52), רמת גן</p>
+        <div class="map-container">
+            <iframe 
+                src="https://google.com" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <a href="https://wa.me" class="whatsapp-float" target="_blank">
+        <img src="https://wikimedia.org" width="35" alt="WhatsApp">
+    </a>
+
+    <footer>
+        <div class="container">
+            <h3>עורך דין דרור בורנשטיין</h3>
+            <div class="contact-info">
+                <p>מגדל משה אביב, קומה 52, רמת גן</p>
+                <p>טלפון: <a href="tel:035757112">03-5757112</a></p>
+            </div>
+            <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 20px;">&copy; 2024 כל הזכויות שמורות - דרור בורנשטיין, משרד עורכי דין</p>
+        </div>
+    </footer>
+
+</body>
+</html>
